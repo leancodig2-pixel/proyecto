@@ -1,0 +1,58 @@
+root { 
+    --primary: #2563eb; 
+    --dark: #1e293b; 
+    --light: #f8fafc; 
+} 
+ 
+body { 
+    font-family: 'Segoe UI', system-ui, sans-serif; 
+    margin: 0; 
+    background-color: var(--light); 
+    transition: background 0.3s; 
+} 
+ 
+header { 
+    text-align: center; 
+    padding: 2rem; 
+    background: var(--dark); 
+    color: white; 
+} 
+ 
+nav ul { 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    list-style: none; 
+    padding: 1rem; 
+    background: #e2e8f0; 
+} 
+ 
+nav a { 
+    text-decoration: none; 
+    color: var(--dark); 
+    padding: 0.5rem 1rem; 
+    margin: 0.2rem; 
+    border-radius: 5px; 
+    background: white; 
+    transition: 0.3s; 
+} 
+ 
+nav a:hover { background: var(--primary); color: white; } 
+ 
+.project-section { 
+    display: none; 
+    padding: 2rem; 
+    max-width: 800px; 
+    margin: auto; 
+    text-align: center; 
+} 
+ 
+.project-section.active { display: block; } 
+ 
+/* Estilos específicos de componentes */ 
+.counter-card h3 { font-size: 4rem; color: gray; } 
+.positive { color: #22c55e !important; } 
+.negative { color: #ef4444 !important; } 
+ 
+/* Modo Oscuro */ 
+body.dark-mode { background: #0f172a; color: white; }
